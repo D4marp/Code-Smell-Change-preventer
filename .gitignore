@@ -1,0 +1,16 @@
+# Compiled Java classes
+*.class
+
+# IDE artifacts
+.idea/
+*.iml
+.vscode/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Build directories
+out/
+bin/
+target/
